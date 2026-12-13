@@ -1,0 +1,14 @@
+{
+  "final_x": 0.2705410531995215,
+  "final_y": 0.005385106552049524,
+  "final_distance": 0.021235212245760544,
+  "path_length": 0.6898212690882264,
+  "min_clearance": 0.018531530058888898,
+  "collision": false,
+  "reached": false,
+  "reached_5cm": true,
+  "sim_time": 2.0000000000000013,
+  "cycles": 100,
+  "mean_plan_s_excl_cycle0": 13.150628289791069,
+  "solve_paths": {}
+}
