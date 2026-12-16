@@ -1,6 +1,6 @@
 # obstacle_field benchmark: status
 
-Updated 2026-12-13 13:47:50. Layout seed 19 (old layout), terminal goal term 10*|p-goal| (not squared), 100 cycles, horizon 2.0 s, 11 knots, cubic spline, seeds 0 to 5. Reference (grid-search shortest path): 0.530 m; straight line 0.500 m.
+Updated 2026-12-16 15:14:14. Layout seed 19 (old layout), terminal goal term 10*|p-goal| (not squared), 100 cycles, horizon 2.0 s, 11 knots, cubic spline, seeds 0 to 5. Reference (grid-search shortest path): 0.530 m; straight line 0.500 m.
 
 Runs: `<method>_s<seed>/` (cycles.csv, final.json, args.json, video). `pending` = not finished yet (may be running).
 
@@ -28,4 +28,4 @@ Finished runs only:
 
 Files: `metrics.csv` (one row per finished run), `summary.txt` (one row per method), `reference_path.json`, `obstacle_field_trajectories.png` (all finished trajectories over the layout).
 
-Last push: 2026-11-24 01:41:49 pushed d52054e to origin/obstacle-field
+Last push: 2026-12-13 13:47:53 pushed a8fd1ce to origin/obstacle-field
